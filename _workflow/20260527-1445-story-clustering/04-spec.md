@@ -46,7 +46,7 @@ bullets         String?   // JSON array of 2-5 bullet strings
 clusterArticles String?   // JSON array of {title, source, url} objects
 ```
 
-After editing, run: `cd /Users/kevinburger/projects/smartbrief && npx prisma migrate dev --name add-topstory-bullets`
+After editing, run: `npx prisma migrate dev --name add-topstory-bullets`
 
 ---
 

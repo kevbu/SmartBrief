@@ -91,7 +91,6 @@ All under `docs/`. Read source from Obsidian vault, write cleaned version to rep
 ### C1. Run audit
 
 ```bash
-cd /Users/kevin/projects/SmartBrief
 npm run build && npm start &
 # wait for server to be ready
 npm run perf
